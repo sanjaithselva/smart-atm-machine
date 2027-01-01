@@ -9,7 +9,7 @@ from atm import SavingsAccount
 
 account = SavingsAccount("Sanjaith", 5000)
 
-app = Flask(__name__, static_folder="static", static_url_path="/images")
+app = Flask(__name__, static_folder="Static", static_url_path="/images")
 app.secret_key = secrets.token_hex(32)
 @app.route("/login", methods=["GET", "POST"])
 def login():
